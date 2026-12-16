@@ -13,3 +13,6 @@ https://doc.kickpi.cn/Products/AllWinner-Image-Installing/A733-Image-Installatio
 
 A733 SDK:
 https://doc.kickpi.cn/Products/SDK-Compilation/A733/Linux_SDK/#_1
+
+搭载全志芯片的第三方开发板资源:
+https://developers.allwinnertech.com/
