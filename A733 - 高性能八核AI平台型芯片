@@ -1,0 +1,158 @@
+# A733 - 高性能八核AI平台型芯片
+
+A733是专为中高端平板电脑和互动显示应用设计的高性能平台型处理器系列。
+
+:::info
+A733系列芯片有多个不同规格的子型号，本页以A733 MX-HN3为例，其它子型号规格略有不同，具体以规格书为准
+:::
+
+![image-20260729132343343](figures/index/image-20260729132343343.png)
+
+## 芯片亮点
+
+- **强劲算力**：双核Arm Cortex-A76 + 六核Arm Cortex-A55大小核架构，主频最高2.0 GHz；内置3TOPS NPU，搭载AI-SR、AI ISP、手势控制等各类AI算法；
+- **高速存储**：兼容LPDDR5内存 + UFS3.0闪存，大幅提升系统读写速度和运行流畅度；
+- **多媒体性能强悍**：支持 H265/VP9 视频解码，最高 8K@24 fps；支持H264视频解码，最高4K@30 fps；支持H265/H264视频编码，最高4K@30 fps；
+- **多屏显示**：具备双屏异显，覆盖RGB/LVDS/Eink/MIPI/eDP/DP等多路显示接口，最高输出4K画面，支持2K@120 fps 高刷新率；
+- **接口齐全**：配备USB2.0*2、USB3.1、PCIe3.0、GMAC千兆网口，外设拓展性强。
+
+## 芯片规格
+
+**CPU**
+
+- Dual-core Arm® Cortex®-A76 + Hexa-core Arm® Cortex®-A55, up to 2.0 GHz
+  - A76: L1 per core 64 KB I-Cache and 64 KB D-Cache, L2 per core 256 KB
+  - A55: L1 per core 32 KB I-Cache and 32 KB D-Cache, L2 per core 128 KB
+  - Shared 1 MB L3 Cache
+- Single-core RISC-V E902, up to 200 MHz
+
+**GPU**
+
+- IMG BXM-4-64 MC1
+
+**NPU**
+
+- NPU, up to 3 TOPS
+
+**Memory & Storage**
+
+- External 32-bit LPDDR4/LPDDR4x/LPDDR5, up to 16 GB
+- 192 KB SRAM + 512 KB shared SRAM
+- SD 2.0/3.0, eMMC 5.0/5.1, and SDIO 2.0/3.0
+- 1x 2-lane UFS 3.0
+- 1x 8-bit RAW NAND Flash
+- 1x SPI Flash, supporting up to Octal-I/O SPI mode and DTR mode
+
+**Graphics & Display**
+
+- DE, supporting independent/synchronous output on the dual display
+  - Main display: up to 4K@60 fps VI/UI output, 4K VI input or 4K UI input
+  - Secondary display: up to 2K VI/UI input
+- DI, up to 1920×1080@60 fps
+- G2D, up to 7680×7680 pixel layer size
+- E-ink, up to 2560×1650@106 fps
+
+**Image**
+
+- ISP
+  - Supports multiple sensors input
+  - Performance of one sensor: linear 8M@60 fps online, 2f-wdr 8M@30 fps online, linear 24M@25 fps offline, and 2f-wdr 8M@30 fps offline
+  - Supports multiple data stream out
+  - Supports ISP adjustment on the PC (online/offline/remote debugging)
+- ENCPP, up to 8K x 8K resolution
+
+**Video Engine**
+
+- Video decoder
+  - H.265 MP, VP9, AVS2, supporting up to 8K@24 fps
+  - H.264 BL/MP/HP, supporting up to 4K@30 fps
+  - H.263 BP, MPEG-1/2/4, AVS+/AVS, VP8, MJPEG, XVID, WMV9, VC-1, Sorenson Spark, supporting up to 1080P@60 fps
+- Video encoder
+  - H.265/H.264, supporting up to 4K@30 fps
+  - MJPEG encoder up to 4K@15 fps
+- Image encoder & decoder
+  - JPEG encoder up to 4K@15 fps
+  - JPEG decoder up to 1080P@60 fps
+
+**Video Output**
+
+- 1x RGB, up to 1920×1080@60 fps
+- 1x dual-link LVDS, up to 1920×1080@60 fps
+- 2x 4-lane MIPI DSI output
+  - Dual-link MIPI DSI supports up to 2.5K@60 fps or 4K@45 fps
+  - Single-link MIPI DSI with DSC, up to 2000×1200@120 fps
+  - Single-link MIPI DSI without DSC, up to 1920×1200@60 fps
+  - Only DSI0 supports DSC1.1
+- 1x eDP1.4b/DP1.4
+  - Up to 4K@60 fps
+  - Supports HDCP1.4 and HDCP2.3
+- 1x HDMI 2.0b TX
+  - Up to 4K@60 fps
+  - Supports HDCP1.4 and HDCP2.2
+
+**Video Input**
+
+- 2x Parallel CSI
+  - 8/10/12/16-bit data width
+  - Up to 4x1280×720@30 fps for BT.656 and up to 4x1920×1080@30 fps for BT.1120
+- 3x MIPI CSI
+  - 4+4+2-lane MIPI CSI, up to 2.0 Gbit/s per lane
+  - Up to 6-channel BK output online
+
+**Audio**
+
+- 5x I2S
+- 1x 8-channel DMIC, up to 8 kHz~48 kHz sampling rate
+- 1x OWA input and 1x OWA output
+
+**Security**
+
+- AES/DES/3DES/XTS/SM4 symmetrical algorithm
+- MD5/SHA/HMAC/SM3 hash algorithm
+- RSA/ECC/SM2 asymmetrical algorithm
+- PRNG/TRNG random bit generate algorithm
+- Support secure boot
+- Support secure memory isolation
+
+**Connectivity**
+
+- 1x PCIe3.0 DM, supporting RC and EP
+- 1x USB3.1 GEN2 DRD, forming a combo PHY with eDP1.4b/DP1.4 or PCIe3.0 DM
+- 1x USB2.0 DRD
+- 1x USB2.0 Host
+- 1x SDIO3.0
+- 1x GMAC
+- 3x 10-channel PWM
+- 5x SPI
+- 9x UART
+- 16x TWI
+- 1x 7-channel GPADC
+- 1x 1-channel LRADC
+- 1x LEDC
+- 2x IR_RX
+- 1x IR_TX
+
+**Power Management**
+
+- Equipped with advanced Allwinner Power & Battery Management ICs
+
+**Package**
+
+- ED-FCCSP 570 balls
+- 15 mm x 15 mm body size, 0.5 & 0.4 mm mixed ball pitch, 0.27 mm ball size
+
+**Process**
+
+- 12 nm
+
+## 应用场景
+
+- GMS平板
+- 学习机、闺蜜机等屏显应用
+- 云笔电、一体机等办公ARM PC
+- 收银机等商显应用
+- 开发板、SBC
+
+## 芯片框图
+
+![image-20260721-diagram](figures/index/image-20260721-diagram.png)
